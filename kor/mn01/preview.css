@@ -24,5 +24,5 @@ ul, li {list-style:none; line-height:0; font-size:0;}
 .slider1 .next {margin-left:305px; width:60px; height:60px;}
 .slider1 .pnBtn .arrow {display:none; position:absolute; top:0; z-index:1; width:60px; height:60px;}
 .slider1 .pnBtn .arrow:hover {filter:alpha(opacity=60);opacity:0.6;}
-.slider1 .prev .arrow {right:0;background:url(http://www.mymisarang.com/kor/mn01/images/arrow_prev.png) no-repeat;}
-.slider1 .next .arrow {left:0;background:url(http://www.mymisarang.com/kor/mn01/images/arrow_next.png) no-repeat;}
+.slider1 .prev .arrow {right:0;background:url(images/arrow_prev.png) no-repeat;}
+.slider1 .next .arrow {left:0;background:url(images/arrow_next.png) no-repeat;}
