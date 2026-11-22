@@ -1,0 +1,40 @@
+@charset "utf-8";
+
+* { margin:0; padding:0;}
+
+html{line-height:0; height:100%;} /* opera 10 */
+html:first-child select{padding-right:6px; height:20px;} /* Opera 9 & Below Fix */
+
+blockquote, pre, abbr, address, big, cite, code, del, dfn, em, ins, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, 
+body, div, span, h1, h2, h3, h4, h5, h6, p, dt, dd, li, table, caption, tr, th, td, a, input, select, textarea {
+font-family:NanumBarunGothic, Arial,Trebuchet MS, Helvetica, sans-serif; font-weight:normal; color:#666; }
+
+body{height:100%; font-size:14px; line-height:1.5em; background:#fff;}
+
+textarea{border:1px solid #ddd; padding:5px;}
+
+table{border-collapse:collapse; border-spacing:0;}
+table caption{width:0; height:0; overflow:hidden; visibility:hidden; font-size:0; line-height:0;}
+
+h1 img, h2 img, h3 img, h4 img, h5 img, h6 img{display:block;}
+
+img, fieldset, button{border:none;}
+span, input {vertical-align:middle;}
+button img{display:none;}
+select {border:solid 1px #ccc; font-size:13px; height:19px;}
+
+ol, ul{list-style:none;}
+blockquote, q{quotes:none;}
+hr{display:none;}
+
+a:link, a:visited{color:#666; text-decoration:none;}
+a:hover, a:active {text-decoration:none;}
+
+
+option{padding-right:6px;} /* Firefox Fix */
+legend{position:absolute; top:0; left:0; width:0; height:0; overflow:hidden; visibility:hidden; font-size:0; line-height:0;}
+
+.clear {*zoom:1;}
+.clear:after {clear:both; display:block; content:"";}
+.fl_left {float:left;}
+.fl_right {float:right;}

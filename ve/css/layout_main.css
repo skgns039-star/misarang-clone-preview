@@ -1,0 +1,160 @@
+@charset "utf-8";
+/* CSS Document */
+
+#top_cnts { width:100%; height:900px; overflow:hidden; position:relative;}
+#top_cnts .top_left {position:absolute; left:0; top:0; width:250px; height:900px; }
+#top_cnts .top_right {padding-left:250px;}
+#top_cnts #guide {position:relative; height:138px;}
+#top_cnts #realstory dt {height:48px; position:relative;}
+#top_cnts #realstory dd {height:238px; position:relative;}
+#guide img, #realstory dt img, #realstory dd img {position:absolute; left:50%; top:0; margin-left:-125px; width:250px;}
+@media screen and (max-width:1280px) {
+	#top_cnts .top_left {width:230px;}
+	#top_cnts .top_right {padding-left:230px;}
+}
+
+
+/*메인비주얼*/
+#top_cnts .top_right #main_visual {height:900px; overflow:hidden; position:relative;}
+
+#main_visual .btnbox {position:absolute; left:50%; bottom:0; z-index:5;	width:100%; height:50px; margin-left:-50%; background:url(../main/images/visual_btn_bg.png);}
+#main_visual .btnbox li {float:left; clear:right; width:14.28%; height:50px; background-position:center center; background-repeat:no-repeat;}
+#main_visual .btnbox li.on {background-color:#bf9c60;}
+#main_visual .btnbox #visual_btn0 {background-image:url(../main/images/visual_btn0.png);}
+#main_visual .btnbox #visual_btn1 {background-image:url(../main/images/visual_btn1.png);}
+#main_visual .btnbox #visual_btn2 {background-image:url(../main/images/visual_btn2.png);}
+#main_visual .btnbox #visual_btn3 {background-image:url(../main/images/visual_btn3.png);}
+#main_visual .btnbox #visual_btn4 {background-image:url(../main/images/visual_btn4.png);}
+#main_visual .btnbox #visual_btn5 {background-image:url(../main/images/visual_btn5.png);}
+#main_visual .btnbox #visual_btn6 {background-image:url(../main/images/visual_btn6.png);}
+@media screen and (max-width:1280px) {
+	#main_visual .btnbox #visual_btn2 {width:16.28%;}
+	#main_visual .btnbox #visual_btn6 {width:12.28%;}
+}
+#main_visual .btnbox li a {height:100%; display:block; cursor:pointer; border-right:1px solid #84888c;}
+#main_visual .btnbox #visual_btn6 a {border-right:none;}
+
+#main_visual .imgbox {width:100%; height:900px; position:relative; overflow:hidden;}
+#main_visual .imgbox li {float:left; height:900px; position:relative; overflow:hidden;}
+#main_visual .imgbox .tempWrap {position:absolute; left:50%; top:0; width:1400px; margin-left:-700px;}
+
+/* main visual1 style*/
+#main_visual .imgbox .visual1 {background:url(../main/images/visual01_bg.jpg) no-repeat center top;}
+#main_visual .imgbox .visual1 .imgs {position:absolute; left:50%; }
+#main_visual .imgbox .visual1 .building {bottom:0; width:266px; height:847px; margin-left:-612px;}
+#main_visual .imgbox .visual1 .text {top:85px; z-index:2; width:724px; height:677px; margin-left:-353px;}
+#main_visual .imgbox .visual1 .doctor {bottom:0; width:471px; height:799px; margin-left:220px;}
+
+@media screen and (max-width:1919px) {
+	#main_visual .imgbox .visual1 .doctor { display:none;}
+	#main_visual .imgbox .visual1 .building { margin-left:-493px;}
+	#main_visual .imgbox .visual1 .text {margin-left:-235px;}
+}
+@media screen and (max-width:1439px) {
+	#main_visual .imgbox .visual1 .building { margin-left:-523px;}
+	#main_visual .imgbox .visual1 .text {margin-left:-265px;}
+}
+@media screen and (max-width:1280px) {
+	#main_visual .imgbox .visual1 .building { margin-left:-523px;}
+	#main_visual .imgbox .visual1 .text {margin-left:-315px;}
+}
+
+/* main visual7 style */
+.visual7 .visual7_top {width:100%; height:138px; text-align:center; background:#5c6573;}
+.visual7 .clear div {float:left; height:762px;}
+.visual7_1 {width:558px; background:#e5e1dc; text-align:right;}
+.visual7_2 {width:284px;}
+.visual7_3 {width:558px; background:#e6eded;}
+
+
+/*중앙컨텐츠*/
+#mid_cnts {position:relative;}
+#mid_cnts #guide {position:absolute;left:0; top:0; width:250px; height:230px; background:url(../main/images/info.jpg) no-repeat center top; overflow:hidden;}
+#mid_cnts #guide a {display:block; width:100%; height:100%; text-indent:-1000px; }
+.cntbox {padding-left:250px;}
+@media screen and (max-width:1280px) {
+	#mid_cnts #guide {width:230px;}
+	.cntbox {padding-left:230px;}
+}
+.cntbox .fl_left {height:230px; clear:right;}
+#mid_cnts .cntbox #star {width:25%; background:url(../main/images/star.jpg) no-repeat center top;}
+#mid_cnts .cntbox #star a {display:block; width:100%; height:100%; text-indent:-1000px; overflow:hidden;}
+
+#mid_cnts .cntbox #reserve {width:25%; background:url(../main/images/reserve.gif) no-repeat center top;}
+#mid_cnts .cntbox #reserve a {display:block; width:100%; height:100%; text-indent:-1000px; overflow:hidden;}
+
+.latest { padding-top:40px; margin:0 20px 0 25px;}
+.latest .titbox {height:47px; position:relative;}
+.latest .titbox .tit {float:left;}
+.latest .titbox .btn_reserve {position:absolute; right:0; top:0; width:79px; height:25px; margin-top:-3px;}
+.latest .titbox .more {	float:right; width:45px; height:17px;}
+.latest .titbox .more a { display:block; width:45px; height:17px; text-indent:-500px; overflow:hidden; background:url(../main/images/btn_more.png) no-repeat;}
+
+.latest .boardbox ul {clear:both;}
+.latest .boardbox li {
+	padding-left:9px; height:21px; background:url(../main/images/bullet_square.gif) left 8px no-repeat;
+}
+.latest .boardbox li .subject { float:left; line-height:21px; overflow:hidden;}
+.latest .boardbox li .date {float:right; font-size:12px; color:#999999; letter-spacing:-0.5px;}
+
+@media screen and (max-width:1680px) {	
+	.latest .boardbox li .subject { display:block; overflow:hidden; width:100%; text-overflow:ellipsis; white-space:nowrap;}
+	.latest .boardbox li .date {display:none;}
+}
+.latest .boardbox li .new {margin-left:2px; vertical-align:middle;}
+
+#mid_cnts .cntbox #counsel_img {width:25%; background:url(../main/images/counsel_img.gif) no-repeat center top;}
+#mid_cnts .cntbox #counsel_img a {display:block; width:100%; height:100%; text-indent:-1000px; overflow:hidden;}
+
+#mid_cnts .cntbox #counsel {width:25%; background:#fff;}
+#mid_cnts .cntbox #bna {width:50%; background:#9995a6;}
+#mid_cnts .cntbox #bna .bna_tit {float:left; width:29%; height:230px; background:url(../main/images/tit_bna.gif) no-repeat center top;}
+#mid_cnts .cntbox #bna .bna_tit a {display:block; width:100%; height:100%; text-indent:-1000px; overflow:hidden; }
+
+#mid_cnts .cntbox #bna #bna_img {float:left; width:71%; height:230px; overflow:hidden; position:relative;}
+#mid_cnts .cntbox #bna #bna_img .imgs {width:100%; height:100%;}
+#mid_cnts .cntbox #bna #bna_img .imgs li {float:left; width:100%; position:relative;}
+#mid_cnts .cntbox #bna #bna_img .imgs li img {position:absolute; left:50%; top:0; width:496px; height:230px; margin-left:-248px;}
+.slideshow_buttontitle .slideshow_simple1_nav{
+    padding: 0px;
+    margin: 0px;
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+}
+.slideshow_buttontitle .slideshow_simple1_nav li{
+    position: relative;
+    padding: 0px;
+    margin-left: 5px;
+    float: left;
+    cursor: pointer;
+    border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -o-border-radius: 4px;
+    -khtml-border-radius: 4px;
+    -webkit-box-shadow: rgba(0,0,0,0.8) 0px 1px 2px;
+    -moz-box-shadow: rgba(0,0,0,0.8) 0px 1px 2px;
+    box-shadow: rgba(0,0,0,0.8) 0px 1px 2px;
+    filter: alpha(opacity=100);
+    -moz-opacity:1;
+    opacity: 1;
+}
+@media screen and (max-width:1440px) {	
+	#mid_cnts .cntbox #bna .bna_tit {display:none;}
+	#mid_cnts .cntbox #bna #bna_img {width:100%;}
+}
+
+
+
+/*하단컨텐츠*/
+#btm_cnts {position:relative;}
+#btm_cnts #loc {position:absolute;left:0; top:0; width:250px; height:230px;}
+#btm_cnts #loc a {display:block; width:100%; height:100%; text-indent:-1000px; background:url(../main/images/map.gif) no-repeat center top; overflow:hidden;}
+@media screen and (max-width:1280px) {
+	#btm_cnts #loc {width:230px;}
+}
+#btm_cnts .cntbox #video {width:50%; background:url(../main/images/video.jpg) no-repeat center top;}
+#btm_cnts .cntbox #video a {display:block; width:100%; height:100%; text-indent:-1000px; overflow:hidden;}
+#btm_cnts .cntbox #press {width:25%; background:#fff;}
+#btm_cnts .cntbox #notice {width:25%; background:#f6f6f6;}

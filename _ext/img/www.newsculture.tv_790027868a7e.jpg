@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>뉴스컬처</title>
+    <meta name="description" content="최신 뉴스, 여가, 스포츠, 라이프 — 뉴스컬처">
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+        <meta name="generator" content="WordPress 6.9.4">
+    <link rel="icon" href="https://newsculture.tv/favicon.ico" type="image/x-icon">
+    <link rel="canonical" href="https://newsculture.tv/">
+    <link rel="stylesheet" id="newsculture-style-css" href="https://newsculture.tv/css/style.css" type="text/css" media="all">
+    <link rel="alternate" type="application/rss+xml" title="뉴스컬처 Feed" href="https://newsculture.tv/feed">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://newsculture.tv/sitemap.xml">
+    <link rel="sitemap" type="application/xml" title="News Sitemap" href="https://newsculture.tv/sitemap-news.xml">
+    <link rel="sitemap" type="application/xml" title="WP Sitemap Index" href="https://newsculture.tv/wp-sitemap.xml">
+    <link rel="sitemap" type="application/xml" title="WP Posts Sitemap" href="https://newsculture.tv/wp-sitemap-posts-post-1.xml">
+    <link rel="sitemap" type="application/xml" title="WP Flashnews Sitemap" href="https://newsculture.tv/wp-sitemap-flashnews-1.xml">
+    <link rel="https://api.w.org/" href="https://newsculture.tv/wp-json/">
+    <meta property="og:title" content="뉴스컬처">
+    <meta property="og:description" content="최신 뉴스, 여가, 스포츠, 라이프 — 뉴스컬처">
+    <meta property="og:url" content="https://newsculture.tv/">
+    <meta property="og:site_name" content="뉴스컬처">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:type" content="website">
+</head>
+<body class="home blog wp-custom-header">
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <a href="https://newsculture.tv/" class="logo">뉴스컬처</a>
+                <span class="header-date">2026년 11월 22일</span>
+                <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('active')">&#9776;</button>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="https://newsculture.tv/" class="active">홈</a></li>
+                                            <li><a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4" >최신뉴스</a></li>
+                                            <li><a href="https://newsculture.tv/%ec%97%ac%ea%b0%80" >여가</a></li>
+                                            <li><a href="https://newsculture.tv/%ec%8a%a4%ed%8f%ac%ec%b8%a0" >스포츠</a></li>
+                                            <li><a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84" >라이프</a></li>
+                                        <li><a href="https://newsculture.tv/contact" >문의</a></li>
+                </ul>
+            </div>
+        </nav>
+
+    </header>
+    <main class="container">
+
+<div class="hero-article">
+    <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ec%8a%a4%ed%81%ac%eb%a6%b0%ec%9d%98-%ec%9e%ac%ec%a1%b0%ec%a0%95%ea%b3%bc-%ec%84%9c%ec%82%ac-%ec%98%88%ec%88%a0%ec%9d%98-%ed%99%95%ec%9e%a5-%eb%a7%8c%eb%8b%ac%eb%a1%9c%eb%a6%ac%ec%95%88/135/">
+        <img src="https://newsculture.tv/images/135.jpg" alt="스크린의 재조정과 서사 예술의 확장: ‘만달로리안’이 직면한 현실과 루카스 미술관의 청사진">
+        <div class="hero-overlay">
+            <span class="section-badge">최신뉴스</span>
+            <h2>스크린의 재조정과 서사 예술의 확장: ‘만달로리안’이 직면한 현실과 루카스 미술관의 청사진</h2>
+            <span class="date">01/05/2026</span>
+        </div>
+    </a>
+</div>
+
+<h2 class="section-title">Mais Notícias</h2>
+<div class="news-grid">
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%8a%a4%ed%81%ac%eb%a6%b0-%eb%84%88%eb%a8%b8%ec%9d%98-%ec%9e%90%ec%95%84%eb%93%a4-%eb%a9%94%ed%83%80%eb%b2%84%ec%8a%a4-%ed%94%bc%eb%82%9c%ec%b2%98%ec%97%90%ec%84%9c-%ed%95%a0%eb%a6%ac%ec%9a%b0/132/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/132.jpg" alt="스크린 너머의 자아들: 메타버스 피난처에서 할리우드 유니버스로">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">스크린 너머의 자아들: 메타버스 피난처에서 할리우드 유니버스로</h3>
+                <p class="card-summary">지혜, 혜지, 민지는 가상세계라는 거대한 맵 안에서 이른바 &amp;lsquo;루저&amp;rsquo;로 전락했다. 현실의 굴레를 벗어던지려 야심 차게 고른 캐릭터의 몸에 도무지 적응하지 못한 탓이다. 화려한 사이버 여전사의 갑옷을 입은 민지는 자신의 아바타가 성인물에 도용당하는 끔찍한 일을 겪었고, 엉성한 구식 로봇의 탈을 쓴 혜지는 지독한 낯가림에 치여 무리에서 튕겨져 나간 채 홀로 떠돈다. 지혜의 상황은 한술 더 뜬다. [&amp;hellip;]</p>
+                <span class="card-date">30/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ed%95%9c%ea%b5%ad-%ec%98%81%ed%99%94%ec%9d%98-%eb%b6%80%ed%99%9c-%ea%b7%b8-%ec%b0%ac%eb%9e%80%ed%95%9c-%ea%b6%a4%ec%a0%81-%eb%b0%95%ed%95%b4%ec%9d%bc%ec%9d%98-%ea%b4%b4%eb%ac%bc%eb%b6%80/129/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/129.jpg" alt="한국 영화의 부활, 그 찬란한 궤적: 박해일의 &amp;#8216;괴물&amp;#8217;부터 2026년 극장가의 대격변까지">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">한국 영화의 부활, 그 찬란한 궤적: 박해일의 &amp;#8216;괴물&amp;#8217;부터 2026년 극장가의 대격변까지</h3>
+                <p class="card-summary">때로는 과거의 평범해 보였던 한 장면이 현재의 거대한 흐름을 설명하는 완벽한 복선이 되기도 한다. 시계를 잠시 2000년대 중반, 한국 영화가 폭발적으로 팽창하던 시절로 되돌려보자. 당시 29세였던 배우 박해일은 2000년부터 5년여간 교제해 온 26세의 프리랜서 방송작가 서윤선 씨와 3월 12일 오후 1시 강남 반포 센트럴시티 밀레니엄홀에서 백년가약을 맺었다. &amp;#8216;와이키키 브라더스&amp;#8217;로 스크린에 발을 들인 그는 &amp;#8216;살인의 추억&amp;#8217;, [&amp;hellip;]</p>
+                <span class="card-date">29/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/k-%ec%bd%98%ed%85%90%ec%b8%a0%ec%9d%98-%ea%b9%8a%ec%9d%b4%ec%99%80-%ed%99%95%ec%9e%a5-%ec%82%b6%ec%9d%98-%ec%95%a0%ed%99%98%ec%9d%84-%eb%b9%84%ec%b6%94%eb%8a%94-%ea%b1%b0%ec%9a%b8%ec%97%90%ec%84%9c/126/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/126.jpg" alt="K-콘텐츠의 깊이와 확장: 삶의 애환을 비추는 거울에서 글로벌 공동 창작으로">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">K-콘텐츠의 깊이와 확장: 삶의 애환을 비추는 거울에서 글로벌 공동 창작으로</h3>
+                <p class="card-summary">드라마 &amp;lt;눈이 부시게&amp;gt;는 흔한 타임루프물이 지닌 판타지적 쾌감을 쫓지 않는다. 25살 혜자가 시계의 힘을 남용하다 하루아침에 노인이 되어버리는 기막힌 설정은 오히려 늙음과 노년을 뼈아프게 성찰하는 도구로 작용한다. 극은 &amp;lsquo;김혜자 헌정 드라마&amp;rsquo;라는 수식어에 걸맞게 배우 김혜자가 지닌 다층적인 이미지를 십분 활용한다. 수십 년간 &amp;ldquo;그래 이 맛이야&amp;rdquo;를 외치던 푸근한 국민 어머니의 얼굴 이면에 새치름한 소녀의 순박함과 히스테릭한 [&amp;hellip;]</p>
+                <span class="card-date">21/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ec%95%88%ec%9e%ac%ed%99%8d%ec%9d%98-%ed%8c%8c%ea%b2%a9-19%ea%b8%88-%eb%b3%80%ec%8b%a0%ea%b3%bc-%ea%b9%80%ed%98%9c%ec%9c%a4%ec%9d%98-%ed%98%b8%eb%9f%ac-%ec%8b%a0%eb%93%9c%eb%a1%ac-%ec%9e%a5%eb%a5%b4/123/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/123.jpg" alt="안재홍의 파격 19금 변신과 김혜윤의 호러 신드롬, 장르의 한계를 부수는 배우들">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">안재홍의 파격 19금 변신과 김혜윤의 호러 신드롬, 장르의 한계를 부수는 배우들</h3>
+                <p class="card-summary">최근 국내 대중문화계는 자신의 익숙한 이미지를 과감히 벗어던지고 완전히 새로운 얼굴로 대중 앞에 선 두 배우의 활약으로 뜨겁다. 티빙 오리지널 드라마 &amp;#8216;엘티엔에스(LTNS)&amp;#8217;에서 전례 없는 고수위 연기를 펼친 안재홍과, 극장가를 서늘하게 물들이며 흥행 돌풍을 일으키고 있는 영화 &amp;#8216;살목지&amp;#8217;의 김혜윤이 그 주인공이다. 로맨스와 공포라는 전혀 다른 장르 속에서 이들은 자신만의 확고한 연기 세계를 구축하며 압도적인 호응을 이끌어내고 [&amp;hellip;]</p>
+                <span class="card-date">16/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ea%b1%b0%eb%8c%80%ed%95%9c-%ec%8b%9c%ec%8a%a4%ed%85%9c%ec%97%90-%eb%a7%9e%ec%84%a0-%ec%9e%91%ea%b3%a0-%ec%b7%a8%ec%95%bd%ed%95%9c-%ec%a1%b4%ec%9e%ac%eb%93%a4-%eb%ac%b8%ed%95%99%ec%9d%b4-%ea%b7%b8/120/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/120.jpg" alt="거대한 시스템에 맞선 작고 취약한 존재들: 문학이 그려낸 두 가지 생존기">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">거대한 시스템에 맞선 작고 취약한 존재들: 문학이 그려낸 두 가지 생존기</h3>
+                <p class="card-summary">아스팔트 위, 스스로 이름을 선택한 생명 인구 66만여 명의 제주도는 서울에 이어 전국에서 두 번째로 도로 보급률이 높은 곳이다. 도심과 해안선은 물론이고 중산간 지역 깊숙한 곳까지 포장도로가 촘촘하게 뻗어 있다. 이토록 고도화된 교통망 이면에는 로드킬이라는 참혹한 그림자가 짙게 깔려 있다. 노루나 고양이 같은 비교적 몸집이 큰 동물들의 희생은 그나마 통계로라도 남지만, 양서류나 파충류처럼 작고 연약한 [&amp;hellip;]</p>
+                <span class="card-date">07/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%8a%a4%ed%81%ac%eb%a6%b0-%ec%86%8d%ec%9d%98-%ec%99%84%eb%b2%bd%ed%95%9c-%ea%b8%b0%ec%88%a0-%ea%b7%b8%eb%a6%ac%ea%b3%a0-%ec%95%84%ec%8a%a4%ed%8c%94%ed%8a%b8-%ec%9c%84%ec%9d%98-%ed%92%80%eb%a6%ac/117/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/117.jpg" alt="스크린 속의 완벽한 기술, 그리고 아스팔트 위의 &amp;#8216;풀리지 않는 매듭&amp;#8217;">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">스크린 속의 완벽한 기술, 그리고 아스팔트 위의 &amp;#8216;풀리지 않는 매듭&amp;#8217;</h3>
+                <p class="card-summary">흙먼지를 일으키며 코너를 맹렬하게 도는 경주용 자동차. 웅덩이를 지날 때마다 사방으로 거친 물보라가 튀어 오른다. 스크린 너머의 우리는 이 역동적인 장면에 자연스럽게 몰입하지만, 사실 이 차와 배경은 전혀 다른 영상 조각들을 이어 붙인 것이거나 현실에 존재조차 하지 않는 컴퓨터 그래픽일지도 모른다. 영화 산업에서 이런 시각 효과(VFX)의 빈틈을 메우는 작업은 그동안 아티스트들의 혹독한 수작업에 의존해 왔다. [&amp;hellip;]</p>
+                <span class="card-date">02/04/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ea%b5%ad%eb%82%b4%ec%99%b8-%ea%b7%b9%ec%9e%a5%ea%b0%80%eb%a5%bc-%ed%9c%a9%ec%93%b0%eb%8a%94-%ea%b1%b0%eb%8c%80-%ec%95%a1%ec%85%98-%ed%9d%a5%ed%96%89-%eb%8f%8c%ed%92%8d-%eb%b2%94%ec%a3%84%eb%8f%84/114/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/114.jpg" alt="국내외 극장가를 휩쓰는 거대 액션 흥행 돌풍: &amp;#8216;범죄도시4&amp;#8217;와 &amp;#8216;두란다르 2&amp;#8217;">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">국내외 극장가를 휩쓰는 거대 액션 흥행 돌풍: &amp;#8216;범죄도시4&amp;#8217;와 &amp;#8216;두란다르 2&amp;#8217;</h3>
+                <p class="card-summary">이제 극장가에서 거대 액션 프랜차이즈의 개봉은 관객들에게 하나의 명절이나 다름없는 행사가 된 모양새다. 명절을 앞두고 치열하게 귀성 기차표를 예매하듯 극장표를 구하려는 팬들의 열기가 뜨겁다. 현재 아시아 극장가 양대 산맥인 한국과 인도에서는 마동석 주연의 &amp;#8216;범죄도시4&amp;#8217;와 란비르 싱 주연의 &amp;#8216;두란다르 2(Dhurandhar 2)&amp;#8217;가 압도적인 흥행 질주를 이어가며 박스오피스를 완벽하게 장악하고 있다. 더 묵직해진 주먹과 잔혹한 빌런의 등장 국내 [&amp;hellip;]</p>
+                <span class="card-date">26/03/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ea%b7%b9%ec%9e%a5%ec%9d%98-%eb%af%b8%eb%9e%98%eb%a5%bc-%ec%a6%9d%eb%aa%85%ed%95%98%eb%8b%a4-%ec%95%95%eb%8f%84%ec%a0%81-%ec%8a%a4%ec%bc%80%ec%9d%bc%eb%a1%9c-%ea%b7%80%ed%99%98%ed%95%9c/111/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/111.jpg" alt="극장의 미래를 증명하다, 압도적 스케일로 귀환한 ‘아바타: 불과 재’">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">극장의 미래를 증명하다, 압도적 스케일로 귀환한 ‘아바타: 불과 재’</h3>
+                <p class="card-summary">넷플릭스가 워너브러더스 인수를 추진하는 등 거대 OTT 플랫폼의 공세 속에 극장의 미래를 우려하는 목소리가 높다. 하지만 제임스 캐머런 감독이 메가폰을 잡고 있는 한, 극장은 사라지지 않을 것으로 보인다. 3년 전 &amp;lsquo;아바타: 물의 길&amp;rsquo;에 이어 공개된 후속작 &amp;lsquo;아바타: 불과 재&amp;rsquo;는 왜 관객이 굳이 극장을 찾아야 하는지에 대한 명확한 해답을 제시한다. 단순한 영화 관람을 넘어선 압도적인 스크린 [&amp;hellip;]</p>
+                <span class="card-date">18/02/2026</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%8a%a4%ed%8f%ac%ec%b8%a0/%ec%a1%b4-%ec%8b%9c%eb%82%98%ec%9d%98-%ed%99%94%eb%a0%a4%ed%95%9c-%ed%94%bc%eb%82%a0%eb%a0%88-%ec%97%ad%eb%8c%80-%ec%b5%9c%ea%b3%a0-%ec%88%98%ec%9d%b5-%ea%b8%b0%eb%a1%9d-%ea%b2%bd%ec%8b%a0/108/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/108.jpg" alt="존 시나의 화려한 피날레, 역대 최고 수익 기록 경신&amp;#8230; 그 열기 오늘 RAW로 이어진다">
+            </div>
+            <div class="card-body">
+                <span class="card-section">스포츠</span>
+                <h3 class="card-title">존 시나의 화려한 피날레, 역대 최고 수익 기록 경신&amp;#8230; 그 열기 오늘 RAW로 이어진다</h3>
+                <p class="card-summary">지난 토요일 워싱턴 D.C.의 캐피털 원 아레나에서 열린 존 시나의 은퇴 경기는 단순한 이별 이상의 기록을 남겼다. 1만 9,232명의 관중이 운집한 이번 &amp;#8216;새터데이 나이츠 메인 이벤트&amp;#8217;는 WWE 역사상 단일 아레나 최고 수익을 기록하는 기염을 토했다. 이는 지난 6월 LA 인튜이트 돔에서 열린 &amp;#8216;머니 인 더 뱅크&amp;#8217;가 세운 기록을 넘어선 수치이며, 캐피털 원 아레나 개장 이래 [&amp;hellip;]</p>
+                <span class="card-date">15/12/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84/%eb%ac%b4%eb%8c%80-%ec%9c%84-%ed%8c%8c%ea%b2%a9-%eb%b3%80%ec%8b%a0%eb%b6%80%ed%84%b0-%ea%b8%80%eb%a1%9c%eb%b2%8c-%ed%98%91%ec%97%85%ea%b9%8c%ec%a7%80-%ec%9d%8c%ec%95%85%ec%9c%bc%eb%a1%9c-%ed%94%bc/105/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/105.jpg" alt="무대 위 파격 변신부터 글로벌 협업까지, 음악으로 피어난 새로운 도전들">
+            </div>
+            <div class="card-body">
+                <span class="card-section">라이프</span>
+                <h3 class="card-title">무대 위 파격 변신부터 글로벌 협업까지, 음악으로 피어난 새로운 도전들</h3>
+                <p class="card-summary">방송인 오정연의 재즈 가수 변신부터 서울의 한 호스텔에서 열린 다국적 뮤지션들의 송캠프까지, 최근 음악을 매개로 한 새로운 도전들이 대중문화계에 활력을 불어넣고 있다. 기존의 영역을 탈피해 무대 위에서 색다른 매력을 발산하거나, 경쟁이 아닌 화합을 위해 국경을 넘어 모인 이들의 이야기를 전한다. 오정연, 아나운서에서 재즈 가수로의 화려한 외출 KBS 아나운서 출신 방송인 오정연이 재즈 가수로 깜짝 변신해 [&amp;hellip;]</p>
+                <span class="card-date">15/12/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%84%b7%ed%94%8c%eb%a6%ad%ec%8a%a4%ec%9d%98-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%bd%98%ed%85%90%ec%b8%a0-%ec%a0%84%eb%9e%b5-%ed%8c%8c%eb%a6%ac%ec%9d%98-%eb%a1%9c%eb%a7%a8%ec%8a%a4%ec%99%80-dc-%ed%9e%88/102/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/102.jpg" alt="넷플릭스의 새로운 콘텐츠 전략: 파리의 로맨스와 DC 히어로의 스트리밍 안착">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">넷플릭스의 새로운 콘텐츠 전략: 파리의 로맨스와 DC 히어로의 스트리밍 안착</h3>
+                <p class="card-summary">클리셰를 정면으로 껴안은 연말 로맨틱 코미디 넷플릭스의 신작 영화 &amp;lsquo;샴페인 프라블럼(Champagne Problems)&amp;rsquo;은 크리스마스 시즌을 겨냥한 로맨틱 코미디의 전형을 보여주며, 주연 배우 밍카 켈리의 매력이 돋보이는 작품이다. 이 영화는 스스로가 가진 진부함을 숨기기보다는 오히려 적극적으로 활용하는 방식을 택했다. 파리의 크리스마스 풍경, 크레페와 마카롱으로 대변되는 미식, 그리고 세느강변에서의 입맞춤 같은 &amp;lsquo;파리에서의 크리스마스&amp;rsquo; 공식이 가득하다. 마치 샴페인 코르크가 [&amp;hellip;]</p>
+                <span class="card-date">19/11/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%94%94%ec%a6%88%eb%8b%88-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%95%84%ec%9d%b4%ec%8a%a4-%ec%87%bc%ec%99%80-%ec%b5%9c%ec%b2%a8%eb%8b%a8-%ea%b8%b0%ec%88%a0%ec%9d%b4-%ea%b2%b0%ed%95%a9%eb%90%9c-%ec%8b%a0/99/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/99.jpg" alt="디즈니, 새로운 아이스 쇼와 최첨단 기술이 결합된 신규 어트랙션 대거 공개">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">디즈니, 새로운 아이스 쇼와 최첨단 기술이 결합된 신규 어트랙션 대거 공개</h3>
+                <p class="card-summary">월트 디즈니가 2026년에 선보일 새로운 아이스 쇼와 함께, 최첨단 오디오-애니매트로닉스 기술을 도입한 신규 어트랙션을 발표하며 전 세계 팬들의 기대를 모으고 있습니다. 2026년 오마하에서 펼쳐지는 &amp;#8216;디즈니 온 아이스&amp;#8217; 디즈니의 마법이 2026년 새로운 아이스 쇼와 함께 오마하를 다시 찾아옵니다. &amp;#8216;디즈니 온 아이스: 로드 트립 어드벤처&amp;#8217;가 내년 3월 5일부터 8일까지 오마하의 CHI 헬스 센터에서 총 7회에 걸쳐 공연될 [&amp;hellip;]</p>
+                <span class="card-date">09/10/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%8a%a4%ed%8f%ac%ec%b8%a0/wwe-%ed%81%ac%eb%9d%bc%ec%9a%b4-%ec%a3%bc%ec%96%bc-2025-%ed%8c%ac%eb%93%a4%ec%9d%84-%eb%86%80%eb%9d%bc%ea%b2%8c-%ed%95%a0-5%ea%b0%80%ec%a7%80-%ec%9e%a0%ec%9e%ac%ec%a0%81-%ec%8b%9c%eb%82%98%eb%a6%ac/96/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/96.jpg" alt="WWE 크라운 주얼 2025: 팬들을 놀라게 할 5가지 잠재적 시나리오">
+            </div>
+            <div class="card-body">
+                <span class="card-section">스포츠</span>
+                <h3 class="card-title">WWE 크라운 주얼 2025: 팬들을 놀라게 할 5가지 잠재적 시나리오</h3>
+                <p class="card-summary">오는 10월 11일 호주 퍼스에서 열리는 WWE의 프리미엄 라이브 이벤트 &amp;#8216;크라운 주얼 2025&amp;#8217;가 다가오면서 팬들의 기대감이 고조되고 있습니다. 확정된 대진표만으로도 충분히 흥미롭지만, WWE의 대형 이벤트에는 언제나 예상치 못한 반전이 숨어 있기 마련입니다. 이번 크라운 주얼 역시 최소 한 가지 이상의 충격적인 전개가 팬들을 기다리고 있을 것이라는 전망이 지배적입니다. 대회 정보 및 전체 대진표 대회명: WWE [&amp;hellip;]</p>
+                <span class="card-date">09/10/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/mcu%ec%9d%98-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%b6%80%ed%99%9c-%ed%8c%90%ed%83%80%ec%8a%a4%ed%8b%b1-4-%ec%8a%a4%ed%8a%b8%eb%a6%ac%eb%b0%8d-%ec%8b%9c%ec%9e%91%ea%b3%bc-%ec%8a%a4%ed%83%a0-%eb%a6%ac/93/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/93.jpg" alt="MCU의 새로운 부활? &amp;#8216;판타스틱 4&amp;#8217; 스트리밍 시작과 스탠 리의 AI 홀로그램 논란">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">MCU의 새로운 부활? &amp;#8216;판타스틱 4&amp;#8217; 스트리밍 시작과 스탠 리의 AI 홀로그램 논란</h3>
+                <p class="card-summary">한때 극장가를 지배했던 마블 시네마틱 유니버스(MCU)가 이른바 &amp;#8216;슈퍼히어로 피로감&amp;#8217;으로 인해 주춤하는 모습을 보였습니다. 이에 케빈 파이기를 필두로 한 마블 스튜디오는 프랜차이즈에 새로운 활력을 불어넣고, 서사적 측면과 흥행 모두에서 과거의 영광을 되찾기 위한 노력을 계속하고 있습니다. 완전한 부활은 2026년 개봉 예정인 &amp;#8216;스파이더맨: 어 브랜드 뉴 데이&amp;#8217;와 &amp;#8216;어벤져스: 둠스데이&amp;#8217; 같은 대작들이 책임질 것으로 보이지만, 창의적인 측면에서는 이미 [&amp;hellip;]</p>
+                <span class="card-date">23/09/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%bd%94%ec%a7%80%eb%a7%88-%ed%94%84%eb%a1%9c%eb%8d%95%ec%85%98-%eb%8d%b0%ec%8a%a4-%ec%8a%a4%ed%8a%b8%eb%9e%9c%eb%94%a9-%ec%95%a0%eb%8b%88%eb%a9%94%ec%9d%b4%ec%85%98-%ec%98%81%ed%99%94-%ec%a0%9c/90/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/90.jpg" alt="코지마 프로덕션, &amp;#8216;데스 스트랜딩&amp;#8217; 애니메이션 영화 제작 공식 발표">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">코지마 프로덕션, &amp;#8216;데스 스트랜딩&amp;#8217; 애니메이션 영화 제작 공식 발표</h3>
+                <p class="card-summary">2025년 9월 23일, 코지마 프로덕션이 설립 10주년 기념 행사 &amp;#8216;Beyond The Strand&amp;#8217;에서 많은 기대를 모아온 &amp;#8216;데스 스트랜딩&amp;#8217;의 애니메이션 영화 프로젝트를 공식 발표하며 티저 트레일러를 공개했습니다. 이번 발표는 전 세계 게임 팬들의 이목을 집중시키고 있습니다. 새로운 주인공 &amp;#8216;모스키토&amp;#8217;의 등장 이번에 공개된 애니메이션 영화의 가제는 &amp;#8216;데스 스트랜딩 모스키토(DEATH STRANDING MOSQUITO)&amp;#8217;로 확정되었습니다. 가장 주목할 만한 점은 원작 게임의 [&amp;hellip;]</p>
+                <span class="card-date">23/09/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%84%b7%ed%94%8c%eb%a6%ad%ec%8a%a4-%ec%8b%a0%ec%9e%91-%eb%a1%b1-%ec%8a%a4%ed%86%a0%eb%a6%ac-%ec%87%bc%ed%8a%b8-%eb%b3%b4%ec%9e%ad-%ed%99%80%ec%8a%a4%eb%a7%a8-%ec%a0%9c%ec%9e%91%ec%a7%84/87/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/87.jpg" alt="넷플릭스 신작 &amp;#8216;롱 스토리 쇼트&amp;#8217;: &amp;#8216;보잭 홀스맨&amp;#8217; 제작진이 선보이는 새로운 가족 드라마">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">넷플릭스 신작 &amp;#8216;롱 스토리 쇼트&amp;#8217;: &amp;#8216;보잭 홀스맨&amp;#8217; 제작진이 선보이는 새로운 가족 드라마</h3>
+                <p class="card-summary">&amp;#8216;보잭 홀스맨&amp;#8217;의 제작진이 넷플릭스를 통해 새로운 애니메이션 코미디 시리즈 &amp;#8216;롱 스토리 쇼트(Long Story Short)&amp;#8217;를 선보였습니다. 이 작품은 때로는 비판을 통해 가장 잘 표현되는 유대인 가족의 전통적인 사랑의 방식을 탐구하며, 여러 세대에 걸친 가족의 이야기를 독특한 방식으로 풀어내 주목받고 있습니다. 슈워퍼 가족을 만나다 이 코미디는 슈워퍼(Schwooper) 가문의 삼 남매를 중심으로 전개됩니다. &amp;#8216;슈워퍼&amp;#8217;라는 성은 어머니 나오미 슈워츠(리사 [&amp;hellip;]</p>
+                <span class="card-date">22/08/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%b9%b4%eb%a9%9c%eb%a1%af-2-%eb%91%90-%eb%b2%88%ec%a7%b8-%ec%9d%b4%ec%95%bc%ea%b8%b0-2026%eb%85%84-11%ec%9b%94-%ea%b0%9c%eb%b4%89-%ed%99%95%ec%a0%95-%ec%83%88%eb%a1%9c/84/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/84.jpg" alt="‘카멜롯 2’ 두 번째 이야기, 2026년 11월 개봉 확정… 새로운 얼굴과 반가운 복귀, 그리고 큰 공백">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">‘카멜롯 2’ 두 번째 이야기, 2026년 11월 개봉 확정… 새로운 얼굴과 반가운 복귀, 그리고 큰 공백</h3>
+                <p class="card-summary">알렉상드르 아스티에, 팬들을 위한 공식 발표 프랑스의 인기 판타지 코미디 시리즈 &amp;#8216;카멜롯(Kaamelott)&amp;#8217;의 두 번째 영화 프로젝트와 관련해 알렉상드르 아스티에 감독이 드디어 입을 열었다. 지난 7월 23일 티저 포스터 공개에 이어, 그는 8월 초 자신의 인스타그램과 X(구 트위터)를 통해 팬들에게 반가운 소식을 전했다. &amp;#8216;카멜롯 2: 두 번째 이야기&amp;#8217;의 2부가 2026년 11월 11일에 극장 개봉된다는 것이다. 1부는 [&amp;hellip;]</p>
+                <span class="card-date">07/08/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%84%b7%ed%94%8c%eb%a6%ad%ec%8a%a4-%ec%98%a4%eb%a7%8c%ea%b3%bc-%ed%8e%b8%ea%b2%ac-%ec%b2%ab-%ec%9d%b4%eb%af%b8%ec%a7%80-%ea%b3%b5%ea%b0%9c%eb%b2%a0%eb%84%b7-%ec%9e%90/81/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/81.jpg" alt="넷플릭스, ‘오만과 편견’ 첫 이미지 공개…베넷 자매 완전체 등장">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">넷플릭스, ‘오만과 편견’ 첫 이미지 공개…베넷 자매 완전체 등장</h3>
+                <p class="card-summary">새로운 제인 오스틴 각색작, 베일을 벗다제인 오스틴의 고전 소설 &amp;lsquo;오만과 편견&amp;rsquo;의 새로운 각색작이 넷플릭스를 통해 시청자들과 만날 준비를 하고 있다. 현재 영국에서 촬영 중인 이 한정 시리즈는 1813년에 출간된 원작을 충실히 재현하겠다는 제작진의 포부와 함께 첫 공식 이미지를 공개했다. 첫 이미지에는 베넷 가문의 다섯 자매와 어머니가 한자리에 모인 모습이 담겼다. 배우진 구성&amp;hellip;올리비아 콜먼부터 루이 파트리지까지베넷 [&amp;hellip;]</p>
+                <span class="card-date">29/07/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%eb%af%b8%ed%8a%b8-%ed%8e%98%ec%96%b4%eb%9f%b0%ec%b8%a0-4-%ea%b3%b5%ec%8b%9d-%ec%a0%9c%eb%aa%a9%ec%9d%80-focker-in-law-%ec%95%84%eb%a6%ac%ec%95%84%eb%82%98/78/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/78.jpg" alt="‘미트 페어런츠 4’ 공식 제목은 ‘Focker In-Law’, 아리아나 그란데 합류">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">‘미트 페어런츠 4’ 공식 제목은 ‘Focker In-Law’, 아리아나 그란데 합류</h3>
+                <p class="card-summary">25년 만에 돌아오는 가족 코미디 유니버설 픽처스는 7월 29일 공식 인스타그램을 통해 인기 코미디 영화 시리즈 &amp;lsquo;미트 페어런츠(Meet the Parents)&amp;rsquo;의 네 번째 작품 제목이 **&amp;lsquo;Focker In-Law&amp;rsquo;**로 확정됐다고 발표했다. 영화는 2026년 추수감사절에 개봉될 예정이다. 이 시리즈는 2000년에 첫 번째 영화가 개봉한 이후, 2004년의 &amp;lsquo;미트 더 포커스(Meet the Fockers)&amp;rsquo;, 2010년의 &amp;lsquo;리틀 포커스(Little Fockers)&amp;rsquo;로 이어졌으며, 이번 작품은 25주년을 [&amp;hellip;]</p>
+                <span class="card-date">29/07/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%b8%8c%eb%9e%98%eb%93%9c-%ed%94%bc%ed%8a%b8%ec%9d%98-f1-%ec%98%81%ed%99%94-%eb%8d%b0%ec%9d%b4%ed%86%a0%eb%82%98%ec%97%90%ec%84%9c-%ea%b1%b0%ec%a0%88%eb%8b%b9%ed%95%9c-%ec%9d%b4%ec%9c%a0/75/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/75.jpg" alt="브래드 피트의 F1 영화, 데이토나에서 거절당한 이유 — &amp;#8216;진정성&amp;#8217;을 위한 선택">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">브래드 피트의 F1 영화, 데이토나에서 거절당한 이유 — &amp;#8216;진정성&amp;#8217;을 위한 선택</h3>
+                <p class="card-summary">할리우드 거장들 앞에 선 한 사람의 결단 할리우드의 전설적인 제작자 제리 브룩하이머와 조셉 코신스키 감독 앞에 선 데이비드 페팃. 그가 맡은 임무는 단순한 촬영 지원이 아니었다. 그가 대표로 있는 국제모터스포츠협회(IMSA)는 데이토나 인터내셔널 스피드웨이(DIS)를 배경으로 한 새로운 영화 프로젝트의 핵심 협력 파트너였다. 브룩하이머와 코신스키는 &amp;lsquo;탑건: 매버릭&amp;rsquo;의 흥행 성공 이후, 브래드 피트 주연의 F1 영화 제작에 착수했다. [&amp;hellip;]</p>
+                <span class="card-date">30/06/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84/%eb%94%b0%eb%9c%bb%ed%95%9c-%ec%9d%b8%ec%84%b1%ec%9c%bc%eb%a1%9c-%ea%b0%90%eb%8f%99-%ec%9d%b4%ed%98%9c%ec%9b%90-%ec%a7%84%ec%8b%ac-%ec%96%b4%eb%a6%b0-%ec%b9%ad%ec%b0%ac%ec%97%90/72/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/72.jpg" alt="“따뜻한 인성으로 감동” 이혜원, 진심 어린 칭찬에 감사 전해">
+            </div>
+            <div class="card-body">
+                <span class="card-section">라이프</span>
+                <h3 class="card-title">“따뜻한 인성으로 감동” 이혜원, 진심 어린 칭찬에 감사 전해</h3>
+                <p class="card-summary">방송인 안정환의 아내이자 전 미스코리아 출신인 이혜원이 최근 온라인에서 화제가 된 따뜻한 댓글에 감사의 마음을 전하며 눈길을 끌고 있다. 이혜원은 지난 7일 자신의 SNS에 &amp;ldquo;세상에나! 열심히 저의 자리에서 느리지만 천천히 살다 보니 이런 댓글도 받고 진짜 오늘 너무 행복하네요. 복 받으실 겁니다&amp;rdquo;라는 글과 함께 한 장의 사진을 공개했다. 공개된 사진에는 그녀가 운영 중인 유튜브 채널 [&amp;hellip;]</p>
+                <span class="card-date">30/06/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%eb%82%98%ec%9d%98-%ec%98%88%ec%83%81-%eb%b0%96-%ed%94%84%eb%9d%bc%ec%9d%b4%eb%93%9c-%ec%95%84%ec%9d%b4%ec%bd%98-%ec%ba%a0%ed%94%84-%ea%b0%90%ec%84%b1-%ea%b0%80%eb%93%9d%ed%95%9c-%eb%b6%84%eb%85%b8/69/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/69.jpg" alt="나의 예상 밖 프라이드 아이콘: 캠프 감성 가득한 &amp;#8216;분노의 질주&amp;#8217;">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">나의 예상 밖 프라이드 아이콘: 캠프 감성 가득한 &amp;#8216;분노의 질주&amp;#8217;</h3>
+                <p class="card-summary">나는 운전을 하지 못하는 42세 레즈비언 여성이다. 이왕 말문을 연 김에 솔직히 말하자면, 거대한 차를 타고 지나치게 빠르게 달리는 사람들을 정말 싫어한다. 그리고 그런 사람들은 미국에서는 셋 중 한 명 꼴이다. 이런 나를 보면, &amp;#8216;분노의 질주(Fast &amp;amp; Furious)&amp;#8217; 시리즈가 내 취향일 거라 생각하는 사람은 거의 없을 것이다. 이 블록버스터 프랜차이즈를 굳이 설명할 필요는 없을 것이다. [&amp;hellip;]</p>
+                <span class="card-date">12/06/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ec%9e%83%ec%96%b4%eb%b2%84%eb%a6%b0-%ec%a0%84%ec%84%a4%ec%9d%98-%ea%b8%b0%ed%83%80-40%eb%85%84-%eb%a7%8c%ec%97%90-%eb%8f%8c%ec%95%84%ec%98%ac%ea%b9%8c-%eb%b0%b1-%ed%88%ac-%eb%8d%94/66/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/66.jpg" alt="잃어버린 전설의 기타, 40년 만에 돌아올까? ‘백 투 더 퓨처’ 팀이 전 세계에 도움 요청">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">잃어버린 전설의 기타, 40년 만에 돌아올까? ‘백 투 더 퓨처’ 팀이 전 세계에 도움 요청</h3>
+                <p class="card-summary">영화 &amp;lsquo;백 투 더 퓨처&amp;rsquo;의 마지막 장면에서 마티 맥플라이는 척 베리의 히트곡 &amp;lsquo;Johnny B. Goode&amp;rsquo;를 열정적으로 연주하며 무대를 장식한다. 그는 당시 체리 레드 색상의 깁슨 ES-345 기타를 연주했는데, 이 기타가 지난 40년간 행방불명이 된 것으로 알려졌다. 40년간 자취를 감춘 전설의 기타 이 상징적인 기타는 오랫동안 대중의 눈앞에서 사라졌으며, 최근 기타 브랜드 &amp;lsquo;깁슨&amp;rsquo;이 공식적으로 기타를 찾기 [&amp;hellip;]</p>
+                <span class="card-date">12/06/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84/%ec%95%88%ec%a0%a4%eb%9d%bc-%eb%b0%b0%ec%85%8b-%ec%95%a0%ed%8b%80%eb%9e%9c%ed%83%80%ec%97%90%ec%84%9c-%eb%af%b8%ec%85%98-%ec%9e%84%ed%8c%8c%ec%84%9c%eb%b8%94-%ec%8b%a0%ec%9e%91/63/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/63.jpg" alt="안젤라 배셋, 애틀랜타에서 ‘미션 임파서블’ 신작 레드카펫 참석">
+            </div>
+            <div class="card-body">
+                <span class="card-section">라이프</span>
+                <h3 class="card-title">안젤라 배셋, 애틀랜타에서 ‘미션 임파서블’ 신작 레드카펫 참석</h3>
+                <p class="card-summary">두 해 전 관객들의 큰 호응을 얻었던 블록버스터 후속작 이후, 영화 팬들이 기다려온 &amp;lsquo;미션 임파서블: 더 파이널 레커닝&amp;rsquo;이 드디어 이번 주 금요일 전국 극장에서 개봉한다. 그러나 애틀랜타의 일부 팬들은 정식 개봉을 앞두고 특별한 경험을 할 수 있었다. 어제 밤 열린 지역 프리미어 시사회에서, 영화에 출연한 아카데미 수상 배우의 인사와 함께 작품을 미리 만나볼 수 있었던 [&amp;hellip;]</p>
+                <span class="card-date">22/05/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ec%84%9c%eb%b0%94%ec%9d%b4%eb%b2%84-%ec%8b%9c%ec%a6%8c-48-%ec%9a%b0%ec%8a%b9%ec%9e%90%eb%8a%94-%eb%88%84%ea%b5%ac-%ea%b2%b0%ec%8a%b9%ec%a0%84%ec%97%90%ec%84%9c-%eb%b0%9d%ed%98%80/60/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/60.jpg" alt="‘서바이버’ 시즌 48 우승자는 누구? 결승전에서 밝혀진 승자의 정체">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">‘서바이버’ 시즌 48 우승자는 누구? 결승전에서 밝혀진 승자의 정체</h3>
+                <p class="card-summary">26일간 피지에서 최소한의 물자만으로 극한의 생존을 이어온 끝에, 리얼리티 생존 프로그램 &amp;lsquo;서바이버&amp;rsquo; 시즌 48의 우승자가 마침내 결정됐다. 우승자에게는 상금 100만 달러가 수여됐다. &amp;lsquo;오직 한 사람만이 승리할 수 있다&amp;rsquo;는 제목의 시즌 마지막 에피소드는 다섯 명의 생존자들로 시작해 점차 세 명으로 줄어들었고, 최종적으로 탈락했던 플레이어들로 구성된 배심단이 투표를 통해 단 한 명의 승자를 결정했다. 이번 시즌은 기존 [&amp;hellip;]</p>
+                <span class="card-date">22/05/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84/%eb%9d%bc%ec%9d%b4%ec%96%b8-%eb%a0%88%ec%9d%b4%eb%86%80%ec%a6%88-%ec%83%88%eb%a1%9c%ec%9a%b4-mcu-%ec%98%81%ed%99%94-%ec%a4%80%eb%b9%84-%ec%a4%91-%ec%9d%b5%ec%88%99%ed%95%9c-%eb%a7%88/57/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/57.jpg" alt="라이언 레이놀즈, 새로운 MCU 영화 준비 중 – 익숙한 마블 아이콘들과 데드풀이 다시 뭉친다">
+            </div>
+            <div class="card-body">
+                <span class="card-section">라이프</span>
+                <h3 class="card-title">라이언 레이놀즈, 새로운 MCU 영화 준비 중 – 익숙한 마블 아이콘들과 데드풀이 다시 뭉친다</h3>
+                <p class="card-summary">&amp;#8216;데드풀 &amp;amp; 울버린&amp;#8217;이 전 세계에서 10억 달러 이상의 흥행 수익을 기록하며 큰 성공을 거둔 가운데, 라이언 레이놀즈가 마블 시네마틱 유니버스(MCU)에서 또 다른 프로젝트를 준비 중이라는 소식이 전해졌다. 이번에는 단독 주연이 아닌, 여러 엑스맨 캐릭터들과 함께하는 앙상블 영화가 될 것으로 보인다. 미국 연예 매체 The Hollywood Reporter에 따르면, 레이놀즈는 현재 새로운 &amp;#8216;데드풀&amp;#8217; 영화를 위한 아이디어를 구상 [&amp;hellip;]</p>
+                <span class="card-date">05/05/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%98%a8%eb%9d%bc%ec%9d%b8-%eb%a6%ac%eb%b7%b0%eb%8a%94-%eb%af%bf%ea%b8%b0-%ec%96%b4%eb%a0%b5%eb%8b%a4-%eb%a0%88%ed%8a%b8%eb%a1%9c-%ea%b0%90%eb%8f%85-%ec%b9%b4%eb%a5%b4/54/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/54.jpg" alt="“온라인 리뷰는 믿기 어렵다” — 레트로 감독 카르тик 수바라지, 솔직한 심경 토로">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">“온라인 리뷰는 믿기 어렵다” — 레트로 감독 카르тик 수바라지, 솔직한 심경 토로</h3>
+                <p class="card-summary">타밀 영화계를 대표하는 감독 중 한 명인 카르틱 수바라지가 최근 개봉한 신작 레트로에 대한 평가와 관련해 온라인 리뷰 문화를 향한 비판적인 입장을 밝혀 화제가 되고 있다. 수리야와 푸자 헤그데가 주연한 이 영화는 로맨스와 액션을 결합한 작품으로, 타밀나두 지역에서는 비교적 안정적인 흥행 흐름을 이어가고 있다. 그러나 텔루구어 더빙판은 기대에 미치지 못하며 상업적으로는 다소 저조한 반응을 보이고 [&amp;hellip;]</p>
+                <span class="card-date">05/05/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ed%8e%91%ed%81%ac%ec%9d%98-%eb%bf%8c%eb%a6%ac%eb%a5%bc-%eb%90%98%ec%a7%9a%eb%8b%a4-%ec%83%88-%eb%8b%a4%ed%81%90%eb%a9%98%ed%84%b0%eb%a6%ac-%ec%9d%8c%ec%95%85-%ec%a0%95%ec%b2%b4%ec%84%b1%ea%b3%bc/51/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/51.jpg" alt="펑크의 뿌리를 되짚다: 새 다큐멘터리, 음악 정체성과 문화의 진화를 조명하다">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">펑크의 뿌리를 되짚다: 새 다큐멘터리, 음악 정체성과 문화의 진화를 조명하다</h3>
+                <p class="card-summary">PBS의 &amp;#8216;Independent Lens&amp;#8217; 시리즈에서 공개된 새로운 다큐멘터리 **《We Want the Funk!》**는 감성적이고도 축제 같은 분위기로 펑크(Funk) 음악의 기원을 탐구한다. 단순한 시작으로 문을 여는 이 작품은, 스튜디오 전설 마커스 밀러(Marcus Miller)가 베이스 기타를 손에 들고 펑키한 리듬을 연주하는 장면으로 시작된다. 곧이어 제임스 브라운(James Brown)의 대표적인 그루브로 이어지며, 다큐멘터리는 하나의 본질적인 질문을 던진다 &amp;mdash; 펑크란 과연 무엇인가? [&amp;hellip;]</p>
+                <span class="card-date">09/04/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84/%ea%b9%80%ec%97%b0%ec%95%84%c2%b7%ea%b3%a0%ec%9a%b0%eb%a6%bc-%ea%b2%b0%ed%98%bc-%ec%82%ac%eb%9e%91-%eb%8b%b4%ec%9d%80-%ec%9b%a8%eb%94%a9%ed%99%94%eb%b3%b4-%ea%b3%b5%ea%b0%9c/48/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/48.jpg" alt="김연아·고우림 결혼, 사랑 담은 웨딩화보 공개">
+            </div>
+            <div class="card-body">
+                <span class="card-section">라이프</span>
+                <h3 class="card-title">김연아·고우림 결혼, 사랑 담은 웨딩화보 공개</h3>
+                <p class="card-summary">전 피겨스케이팅 국가대표 김연아와 크로스오버 그룹 포레스텔라의 멤버이자 성악가인 고우림이 결혼을 앞두고 웨딩화보를 공개하며 많은 팬들의 축하를 받고 있다. 김연아와 고우림은 22일 서울 시내의 한 예식장에서 백년가약을 맺는다. 두 사람의 결혼식은 양가 가족과 가까운 지인들만 초대한 가운데, 외부 공개 없이 조용하고 품격 있게 진행될 예정이다. 고우림의 소속사 비트인터렉티브와 김연아의 소속사 올댓스포츠는 결혼 당일 오전, 공식 [&amp;hellip;]</p>
+                <span class="card-date">09/04/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/27-%eb%a6%ac%ec%82%ac-%e2%99%a5%ec%9e%ac%eb%b0%9c-%eb%82%a8%ec%b9%9c%ea%b3%bc-%ea%b2%b0%ed%98%bc-%ea%b0%80%eb%8a%a5%ec%84%b1-%ea%b0%80%ec%a1%b1-%ec%97%ac%ed%96%89%ec%9c%bc%eb%a1%9c/45/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/45.jpg" alt="‘27&amp;#8242; 리사, ♥재발 남친과 결혼 가능성? 가족 여행으로 더 강해진 연애속">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">‘27&amp;#8242; 리사, ♥재발 남친과 결혼 가능성? 가족 여행으로 더 강해진 연애속</h3>
+                <p class="card-summary">리사가 여자 차원과 함께 이탈리아로 행행을 한 것이 아니라, 남자 친구로 아름다운 프레데리크 아르노의 가족과도 함께한 행행이었다. 공개된 사진에서 리사는 평소와 바로 같은 캠핑 장로 이탈리아의 버르나르 아르노 우이브쿼모에헤네시(LVMH) 회장의 가족과 여성부록 위에서 잡아 놀았는다. 리사는 이전도 프레데리크 아르노와 연애속이 본격적으로 복합되었다는 의귀를 보이게 하여, 작년 7월부터 둘의 연애와 관련해 발사된 뉴스들이 계속되어 온 모양이다. [&amp;hellip;]</p>
+                <span class="card-date">14/03/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ec%98%a4%ec%95%84%ec%8b%9c%ec%8a%a4-%ed%94%bc%ed%82%a4-%eb%b8%94%eb%9d%bc%ec%9d%b8%eb%8d%94%ec%8a%a4-%ec%a0%9c%ec%9e%91%ec%9e%90%ec%99%80-%ec%bd%98%ec%84%9c%ed%8a%b8-%ec%98%81/42/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/42.jpg" alt="오아시스, ‘피키 블라인더스’ 제작자와 콘서트 영화 제작">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">오아시스, ‘피키 블라인더스’ 제작자와 콘서트 영화 제작</h3>
+                <p class="card-summary">전설적인 브릿팝 밴드 오아시스(Oasis)가 재결합 투어를 기념하는 대형 프로젝트를 진행한다. 밴드는 이번 월드 투어의 모습을 담은 콘서트 영화를 제작하며, 여기에 인기 드라마 *피키 블라인더스(Peaky Blinders)*의 제작자인 스티븐 나이트(Steven Knight)가 프로듀서로 참여한다. 감독은 다큐멘터리 분야에서 두각을 나타낸 딜런 서던(Dylan Southern)과 윌 러브레이스(Will Lovelace)가 맡는다. 음악 전문 매체 Pitchfork에 따르면, 영화의 제목은 Oasis Live &amp;#8217;25로 결정되었으며, 매그나 [&amp;hellip;]</p>
+                <span class="card-date">14/03/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ea%b0%95%ed%92%80-%ec%9e%91%ea%b0%80-%eb%ac%b4%eb%b9%99-%ec%8b%9c%ec%a6%8c2-%ea%b0%80%eb%8a%a5%ec%84%b1%ec%9d%80-%ec%9e%88%ec%a7%80%eb%a7%8c-%ea%b3%a0%eb%af%bc%eb%90%98%eb%8a%94-%ec%9d%b4/39/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/39.jpg" alt="강풀 작가 &amp;#8220;&amp;#8216;무빙&amp;#8217; 시즌2? 가능성은 있지만&amp;#8230; 고민되는 이유&amp;#8221;">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">강풀 작가 &amp;#8220;&amp;#8216;무빙&amp;#8217; 시즌2? 가능성은 있지만&amp;#8230; 고민되는 이유&amp;#8221;</h3>
+                <p class="card-summary">SBS 러브FM 라디오 프로그램 &amp;#8216;허지웅쇼&amp;#8217;에 강풀 작가가 게스트로 출연해 다양한 이야기를 나눴다. 강풀 작가는 최근 인기리에 종영한 드라마 &amp;#8216;무빙&amp;#8217;의 원작자이자 각본가로, 시즌2에 대한 가능성을 직접 언급했다. &amp;#8216;무빙&amp;#8217;은 초능력을 숨기고 살아가는 아이들과, 과거의 아픈 비밀을 간직한 부모들의 이야기를 그린 휴먼 액션 드라마로, 원작 웹툰을 바탕으로 제작되었다. 디즈니+에서 방영된 이 작품은 1화부터 20화까지 순차적으로 공개되며 많은 시청자의 [&amp;hellip;]</p>
+                <span class="card-date">13/03/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ed%99%94%eb%a0%a4%ed%95%98%ea%b2%8c-%eb%8f%8c%ec%95%84%ec%98%a8-%ed%81%ac%eb%9d%bc%ec%9e%84%ec%94%ac-%eb%a6%ac%ed%84%b4%ec%a6%88-%ec%b6%9c%ec%97%b0%ec%a7%84%ec%9d%98-%ea%b0%90%ec%82%ac-%ec%9d%b8/36/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/36.jpg" alt="화려하게 돌아온 &amp;#8216;크라임씬 리턴즈&amp;#8217;, 출연진의 감사 인사">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">화려하게 돌아온 &amp;#8216;크라임씬 리턴즈&amp;#8217;, 출연진의 감사 인사</h3>
+                <p class="card-summary">지난주 종영한 JTBC 예능 프로그램 &amp;lt;크라임씬 리턴즈&amp;gt;가 팬들의 뜨거운 관심 속에서 성공적으로 막을 내렸다. 독창적인 콘셉트와 치밀한 연출로 사랑받은 이 프로그램의 출연진 7인은 성원해준 팬들에게 친필 메시지를 전하며 감사 인사를 전했다. 출연진의 진심 어린 메시지 프로그램을 통해 무게감 있는 연기를 선보이며 깊은 인상을 남긴 장진은 &amp;#8220;이 프로그램이 다시 만들어지길 간절히 바란다&amp;#8221;며 차기 시즌에 대한 기대감을 [&amp;hellip;]</p>
+                <span class="card-date">10/03/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%eb%8f%84%eb%b8%8c%ec%8a%a4doves-constellations-for-the-lonely-%ed%94%84%eb%a1%9c%ea%b7%b8-%eb%a1%9d%ec%9d%98-%ec%88%a8%ea%b2%a8%ec%a7%84-%ec%96%bc%ea%b5%b4/33/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/33.jpg" alt="도브스(Doves) – Constellations for the Lonely: 프로그 록의 숨겨진 얼굴">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">도브스(Doves) – Constellations for the Lonely: 프로그 록의 숨겨진 얼굴</h3>
+                <p class="card-summary">영국 밴드 도브스(Doves)는 사실상 프로그레시브 록 밴드가 아닐까? 지금까지는 그들을 주로 감성적인 인디 밴드로 여겨왔지만, 이번 앨범 Constellations for the Lonely를 듣고 나니 그들의 음악적 정체성이 더욱 분명해졌다. 도브스의 음악에는 스파게티 웨스턴 영화 사운드트랙의 요소, 스콧 워커(Scott Walker) 스타일의 극적인 표현, 크라우트록(Krautrock) 특유의 리듬, 그리고 일렉트로니카적인 요소가 섞여 있다. 하지만 이러한 요소들은 어디까지나 단순하고 직관적인 [&amp;hellip;]</p>
+                <span class="card-date">27/02/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ea%b8%b0%ec%83%81%ec%ba%90%ec%8a%a4%ed%84%b0-%ec%b6%9c%ec%8b%a0-%ec%95%88%ed%98%9c%ea%b2%bd-%ea%b2%b0%ed%98%bc-%ec%86%8c%ec%8b%9d-%ec%a0%84%ed%95%b4-%ec%82%ac%ed%9a%8c%eb%8a%94-%eb%b0%b0/30/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/30.jpg" alt="기상캐스터 출신 안혜경, 결혼 소식 전해… 사회는 배우 송중기">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">기상캐스터 출신 안혜경, 결혼 소식 전해… 사회는 배우 송중기</h3>
+                <p class="card-summary">방송인 겸 배우 안혜경이 웨딩마치를 올린다. 안혜경은 24일 서울 청담동의 한 예식장에서 결혼식을 진행하며, 예비신랑은 촬영감독 송요훈으로 알려졌다. 이날 결혼식 사회는 배우 송중기가 맡아 눈길을 끈다. 송요훈 감독과 송중기는 2021년 방영된 드라마 빈센조를 통해 인연을 맺었다. 안혜경은 지난 2월 초 송중기가 연극 독의 마지막 공연을 관람하며 두 사람의 친분을 자랑한 바 있다. 당시 자신의 SNS에 [&amp;hellip;]</p>
+                <span class="card-date">27/02/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%ec%a4%84%eb%a6%ac%ec%95%84-%eb%a7%88%ec%9d%b4%ed%81%b4%ec%8a%a4%ec%99%80-%eb%a7%88%eb%a0%8c-%eb%aa%a8%eb%a6%ac%ec%8a%a4%ec%9d%98-%ed%98%91%ec%97%85-scissors%eb%a1%9c-%ec%a0%84/27/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/27.jpg" alt="줄리아 마이클스와 마렌 모리스의 협업: “Scissors”로 전하는 메시지">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">줄리아 마이클스와 마렌 모리스의 협업: “Scissors”로 전하는 메시지</h3>
+                <p class="card-summary">줄리아 마이클스(Julia Michaels)와 마렌 모리스(Maren Morris)는 2010년대 중반 대중음악계에서 빛을 발한 두 아티스트로, 각자의 음악 세계에서 독특한 색깔을 보여주며 주목받아왔습니다. 줄리아 마이클스는 주로 작곡가로 유명하지만, 솔로 아티스트로도 다수의 뛰어난 곡을 발표하며 인기를 얻었습니다. 한편, 마렌 모리스는 컨트리 음악의 스타로 출발했지만, 이후 팝 음악으로 영역을 확장하며 Zedd와 함께한 &amp;#8220;The Middle&amp;#8221;로 대중적인 성공을 거두었습니다. 최근에는 내슈빌 음악계와 [&amp;hellip;]</p>
+                <span class="card-date">10/01/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%ed%99%94%ec%9d%b4%ed%8a%b8-%ec%8a%a4%ed%8a%b8%eb%9d%bc%ec%9d%b4%ed%94%84%ec%8a%a4-20%ec%a3%bc%eb%85%84-%ea%b8%b0%eb%85%90-get-behind-me-satan-%ec%9e%ac%eb%b0%9c%eb%a7%a4-%ea%b3%b5/24/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/24.jpg" alt="화이트 스트라이프스, 20주년 기념 ‘Get Behind Me Satan’ 재발매 공개">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">화이트 스트라이프스, 20주년 기념 ‘Get Behind Me Satan’ 재발매 공개</h3>
+                <p class="card-summary">화이트 스트라이프스의 &amp;#8220;가장 오해받은 앨범&amp;#8221;으로 알려진 Get Behind Me Satan이 발매 20주년을 맞아 새로운 모습으로 돌아옵니다. 잭 화이트의 Third Man Records가 진행 중인 Vault 구독 시리즈의 일환으로 출시되는 이번 특별 에디션 Get Behind Me Satan XX는 2005년 원작 앨범의 동반 작품으로, 두 장의 레코드와 7인치 싱글, 블루레이 디스크로 구성된 특별 세트로 선보입니다. Third Man Records의 [&amp;hellip;]</p>
+                <span class="card-date">10/01/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80/%eb%8f%84%eb%91%91%eb%93%a4%ec%9d%98-%ec%99%95%ea%b5%ad-2-%ed%8c%90%ed%85%8c%eb%9d%bc-%eb%a6%ac%eb%b7%b0-%ed%84%b0%ed%94%84%ed%95%9c-%ea%b2%bd%ec%b0%b0%ea%b3%bc-%eb%a7%a4%eb%a0%a5/21/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/21.jpg" alt="‘도둑들의 왕국 2: 판테라’ 리뷰: 터프한 경찰과 매력적인 도둑의 동맹">
+            </div>
+            <div class="card-body">
+                <span class="card-section">여가</span>
+                <h3 class="card-title">‘도둑들의 왕국 2: 판테라’ 리뷰: 터프한 경찰과 매력적인 도둑의 동맹</h3>
+                <p class="card-summary">2018년에 개봉한 액션 영화 **&amp;lsquo;도둑들의 왕국&amp;rsquo;**의 후속작인 **&amp;lsquo;도둑들의 왕국 2: 판테라&amp;rsquo;**는 전작의 강렬한 액션과 긴장감을 이어받으면서도 글로벌 하이스트 장르의 특성을 강조한 작품입니다. 복잡하게 얽힌 서사 속에서도 흥미로운 액션 장면들과 색다른 캐릭터 관계를 통해 관객에게 또 다른 재미를 선사합니다. 이번 영화에서 로스앤젤레스의 보안관 빅 닉(제라드 버틀러)은 범죄의 세계로 깊이 뛰어듭니다. 그의 목표는 프랑스 니스에서 도둑 도니 [&amp;hellip;]</p>
+                <span class="card-date">10/01/2025</span>
+            </div>
+        </a>
+            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4/%eb%b0%95%ec%84%9c%ec%a4%80-%ec%a7%a7%ec%a7%80%eb%a7%8c-%ea%b0%95%eb%a0%ac%ed%95%9c-%ec%a1%b4%ec%9e%ac%ea%b0%90%ec%9c%bc%eb%a1%9c-%eb%8d%94-%eb%a7%88%eb%b8%94%ec%8a%a4%ec%97%90%ec%84%9c-%eb%b9%9b/18/" class="news-card">
+            <div class="card-image">
+                <img src="https://newsculture.tv/images/18.jpg" alt="박서준, 짧지만 강렬한 존재감으로 &amp;#8216;더 마블스&amp;#8217;에서 빛나다">
+            </div>
+            <div class="card-body">
+                <span class="card-section">최신뉴스</span>
+                <h3 class="card-title">박서준, 짧지만 강렬한 존재감으로 &amp;#8216;더 마블스&amp;#8217;에서 빛나다</h3>
+                <p class="card-summary">한국 배우 박서준이 마블 스튜디오의 영화 **&amp;lsquo;더 마블스&amp;rsquo;**를 통해 할리우드에 첫발을 내디뎠다. 하지만 영화의 제작 과정과 캐릭터 설정에 대한 팬들의 우려가 적지 않았다. 예고편에서 스쳐 지나가는 긴 머리 스타일과 유출된 사진 속 독특한 의상이 그의 캐릭터, 얀 왕자에 대한 걱정을 자아냈기 때문이다. 얀 왕자의 등장과 발리우드 같은 첫 인상 영화 속 박서준의 등장은 비교적 짧았지만, [&amp;hellip;]</p>
+                <span class="card-date">10/01/2025</span>
+            </div>
+        </a>
+    </div>
+
+
+    </main>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">뉴스컬처</div>
+                <div class="footer-links">
+                                            <a href="https://newsculture.tv/%ec%b5%9c%ec%8b%a0%eb%89%b4%ec%8a%a4">최신뉴스</a>
+                                            <a href="https://newsculture.tv/%ec%97%ac%ea%b0%80">여가</a>
+                                            <a href="https://newsculture.tv/%ec%8a%a4%ed%8f%ac%ec%b8%a0">스포츠</a>
+                                            <a href="https://newsculture.tv/%eb%9d%bc%ec%9d%b4%ed%94%84">라이프</a>
+                                        <a href="https://newsculture.tv/contact">문의</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 뉴스컬처. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('active');
+        });
+    </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"b31ed260c2f64c4b95838849f6cdc7f8","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
