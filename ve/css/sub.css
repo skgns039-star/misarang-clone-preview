@@ -1,0 +1,127 @@
+@charset "utf-8";
+/*각 서브별 스타일 파일, 공통요소는 layout.css에 있음*/
+
+/*sub main*/
+.sub_main img {position:absolute; left:50%; top:0; width:1470px; height:1000px; margin-left:-735px;}
+.mn1 .sub_main {background-color:#98d2d9;}
+.mn2 .sub_main {background-color:#94dcf3;}
+.mn3 .sub_main {background-color:#fccbcb;}
+.mn4 .sub_main {background-color:#e6e6e6;}
+.mn5 .sub_main {background-color:#e6caac;}
+.mn6 .sub_main {background-color:#d9d9d9;}
+.mn7 .sub_main {background-color:#d6d8da;}
+.mn8 .sub_main {background-color:#b1b5bb;}
+.mn9 .sub_main {background-color:#101f05;}
+.mn12 .sub_main {background-color:#d9d9d9;}
+.mn13 .sub_main {background-color:#b1c5cf;}
+
+
+/*서브타이틀*/
+.sub_tit {margin-bottom:20px !important;}
+
+/*병원소개 서브메인 버튼*/
+.menubox_wrap {position:relative;}
+.menubox {position:absolute; left:40%; top:265px; z-index:2; width:900px; margin-left:-450px;}
+.menubox dl {width:480px; border-top:solid 5px #3b5153; border-bottom:solid 2px #405153; padding-top:15px;}
+.menubox dl dt {padding: 10px 0 30px; font-size: 30px; color: #1f5f66;} 
+.menubox dl dd {padding-bottom:17px;font-size: 25px;}
+.menubox dl dd p {width: 7px; height: 7px; background: #207680; float: left;}
+.menubox dl dd a {display: block; margin-left: 10px; color: #207680; margin: 5px 15px;}
+
+/*둘러보기*/
+.preview {margin-bottom:20px;}
+.preview .fl_left {width:751px; height:1065px; margin-right:1px;}
+.preview .fl_right {width:148px;}
+.preview .fl_right li {height:81px; margin-bottom:1px; background:#6f6f6f;}
+.preview .fl_right li:hover, .preview .fl_right li.on {background:#fe6f21;}
+
+/*진료안내 & 오시는길*/
+.cnt_box .map_tit, .cnt_box .map_api {margin-bottom:15px;}
+.map_api .map_img { position:relative;}
+.map_img div {display:none;}
+.map_img div#road1 {display:block;}
+.map_api dl {width:900px; height:60px; overflow:hidden;}
+.map_api dt {float:left; width:160px; height:60px;}
+.map_api dd {float:left; width:184px; height:60px; background:#b3b3b3; margin-right:1px; cursor:pointer;}
+.map_api dd.last_dd {margin-right:0;}
+.map_api dd.on {background:#ff9900;}
+
+/*이미지컨텐츠 공통*/
+.cnt_box { width:900px; margin:0 auto;}
+.cnt_box p { margin-bottom:40px;}
+.cnt_box.special p { margin-bottom:30px;}
+
+.cnt_box2 {overflow:hidden;}
+.cnt_box2 p {margin:0 auto; text-align:center; position:relative; margin-bottom:40px;}
+.cnt_box2 p.long_img img {position:absolute; left:50%; top:0; width:1490px; margin-left:-745px;}
+
+.cnt_wrap {width:900px; margin:0 auto; margin-bottom:40px;}
+.cnt_wrap .cnt_tit {margin-bottom:25px; text-align:left;}
+
+.mg15 {margin-bottom:15px !important;}
+.mg25 {margin-bottom:25px !important;}
+.gray_bg {background:#eee;}
+
+.sub_title {width:900px; margin:0 auto; margin-bottom:25px;}
+p.mg_btm10 {margin-bottom:10px;}
+.tit_mg20 {clear:both; margin-bottom:20px;}
+.caution {width:900px; margin:0 auto;}
+.txt_mg15 {margin-bottom:15px;}
+#btn_caution {display:block; cursor:pointer; width:369px; height:40px; text-indent:-1000px; overflow:hidden; background:url(../mn03/images/btn_caution.gif) no-repeat;}
+#caution {display:none; clear:both;}
+
+/*남다른미사랑*/
+.tit_unique {clear:both; margin-bottom:27px;}
+#unique {width:900px; margin:0 auto; margin-bottom:27px;}
+#unique li {width:292px; min-height:335px; margin-right:12px; margin-bottom:13px; font-size:0; line-height:0; float:left;}
+#unique li.no_rmg {margin-right:0;}
+
+
+/*이마 귀족 무턱*/
+.line_tabs {width:900px; height:41px; margin:0 auto; margin-bottom:30px;}	
+.line_tabs ul li {width:300px; height:41px; float:left; background-repeat:no-repeat; background-position:left 0;}
+.line_tabs li.line1 {background-image:url(/ve/mn03/images/sub5_tab1.gif);}
+.line_tabs li.line2 {background-image:url(/ve/mn03/images/sub5_tab2.gif);}
+.line_tabs li.line3 {background-image:url(/ve/mn03/images/sub5_tab3.gif);}
+.line_tabs li:hover, .line_tabs li.on {background-position:left -41px;}
+.line_tabs li a {display:block; width:100%; height:0; padding-top:41px; overflow:hidden;}
+
+
+/*통통후기*/
+#sub_visual.mn10_visual01 {background:url(../mn10/images/sub_top_bg.jpg) no-repeat center top;}
+#sub_visual.mn10_visual01 h2 {width:571px !important; height:133px !important;}
+#sub_visual.mn10_visual01 h2 img {position:static !important; left:0 !important; width:1000px !important; height:133px !important; margin:0 !important;}
+#sub_visual .visual_cnt .v_tit {float:left; margin-top:61px;}
+#sub_visual .visual_cnt .best {float:right; margin-top:68px; margin-right:14px;}
+
+#sub_visual .best_imgs {margin-top:15px; margin-left:-5px; width:930px;}
+#sub_visual .best_imgs li {	float:left; margin:0 15px;}
+#sub_visual .best_imgs li span {display:block;}
+#sub_visual .best_imgs li .sbj {text-align:left;}
+#sub_visual .best_imgs li .sbj a {height:25px; line-height:25px; color:#336600;}
+
+/*탭*/
+.tabs {margin-bottom:10px;}
+.tabs li {width:11.1%; float:left;}
+.tabs li a {display:block; height:39px; font-size:14px; line-height:39px; text-align:center; border:solid 1px #d9d9d9; border-left-width:0;}
+.tabs li.all a {border-left-width:1px;}
+.tabs li a:hover, .tabs li a.on {color:#fff; font-weight:600;}
+#wrap.mn10 .tabs li a:hover, #wrap.mn10 .tabs li a.on {background:#77b36b; border-color:#77b36b;}
+#wrap.mn11 .tabs li a:hover, #wrap.mn11 .tabs li a.on {background:#6699cc; border-color:#6699cc;}
+
+
+/*리얼셀카*/
+/*#boardbox.realselca .gal_img img {width:210px; height:250px;}*/
+
+#boardbox.realselca .gal_img img {width:225px; height:165px;}
+
+/*전후사진*/
+#boardbox.bna .gal_img img {width:440px; height:285px;}
+
+/*미사랑미디어*/
+#boardbox.media .gal_img img {width:280px; height:175px;}
+
+/*웹진*/
+.webzine .gal_img img {border:1px solid #d9d9d9; border-bottom:0; width:208px; height:289px;}
+.latest_img {text-align:center; margin-bottom:20px;}
+.latest_img img {border:solid 1px #d9d9d9; padding:30px; padding-top:0;}

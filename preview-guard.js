@@ -8,7 +8,8 @@
   var BLOCK=/\/(member|bbs)\/|login|join|logout|write|_ok\.php|proc\.php|action\.php|mail\.php/i;
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href]');
-    if(a && BLOCK.test(a.getAttribute('href')) && /mymisarang\.com|^\/|\.php/.test(a.getAttribute('href'))) return stop(e);
+    // 11/30: 회원·글쓰기 화면은 복제본 안에 화면 모양만 있음(폼은 막힘). 원본 사이트로 가는 회원·글쓰기 링크만 막는다.
+    if(a && BLOCK.test(a.getAttribute('href')) && /mymisarang\.com/.test(a.getAttribute('href'))) return stop(e);
   },true);
   var X=window.XMLHttpRequest&&XMLHttpRequest.prototype.open;
   if(X){ XMLHttpRequest.prototype.open=function(m,u){ if(String(m).toUpperCase()==='POST'){ this.send=function(){ alert(MSG); }; } return X.apply(this,arguments); }; }

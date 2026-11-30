@@ -1,0 +1,60 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head><meta name="robots" content="noindex,nofollow"><script src="../../preview-guard.js"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<title>둘러보기 - 미사랑성형외과</title>
+<script type="text/javascript" src="../../_ext/ajax.googleapis.com/ajax/libs/jquery/1.8.0/jquery.min.js"></script>
+<script type="text/javascript" src="../../kor/js/superslide.2.1.js"></script>
+<link rel="stylesheet" href="../../kor/mn01/preview.css" type="text/css" />
+</head>
+<body>
+<div id="guide">
+	<div class="floor"><img src="images/btm_f3.png" width="637" height="125" alt="3층 양악 협진 W Star 치과" /></div>
+    <div class="slider1">	  
+      <div class="bd1">
+        <ul>
+          <li><img src="../../kor/mn01/images/f3_1.jpg" width="751" height="1065" alt="1" /></li>
+          <li><img src="../../kor/mn01/images/f3_2.jpg" width="751" height="1065" alt="2" /></li>
+          <li><img src="../../kor/mn01/images/f3_3.jpg" width="751" height="1065" alt="3" /></li>
+          <li><img src="../../kor/mn01/images/f3_4.jpg" width="751" height="1065" alt="3" /></li>
+        </ul>
+      </div>
+      <div class="hd">
+        <ul>
+    
+        </ul>
+      </div>
+      <div class="pnBtn prev"><a class="arrow" href="javascript:void(0)"></a></div>
+      <div class="pnBtn next"><a class="arrow" href="javascript:void(0)"></a></div>
+    </div>
+</div>
+<script type="text/javascript">
+jQuery(".slider1 .bd1 li").first().before( jQuery(".slider1 .bd1 li").last() );
+jQuery(".slider1").hover(function(){
+	 jQuery(this).find(".arrow").stop(true,true).fadeIn(300) 
+	 },function(){ 
+	 	jQuery(this).find(".arrow").fadeOut(300) });				
+	 jQuery(".slider1").slide(
+	 	{ titCell:".hd ul", mainCell:".bd1 ul", effect:"leftLoop",autoPlay:true, vis:3,autoPage:true, trigger:"click"}
+		
+	);
+
+function classOn(n){
+	
+	var len = $(".slider1 .hd ul li").length;
+	for(i=0; i<len; i++){
+		if(i == n) {
+			var img = "images/slider-btn"+n+"_on.gif?a=1"
+			//alert(img);
+			$('.hd_class'+n).attr({"src":img});
+		}else{
+			var img = "images/slider-btn"+i+"_off.gif?a=1"
+			//alert(img);
+			$('.hd_class'+i).attr({"src":img});
+		}	
+	}
+}
+</script>
+</body>
+</html>                
